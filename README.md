@@ -1,0 +1,1 @@
+The source code of LITNMF and the associated experimental results are available at https://github.com/LITNMF. The benchmark image datasets can be obtained from their respective original sources cited in this paper.
